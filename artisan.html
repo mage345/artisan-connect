@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Artisan Profile — artisanConnect</title>
+
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+
+      <style>
+      .card-photo {
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+    .portfolio img {
+      width: 200px;
+      height: 150px;
+      object-fit: cover;
+
+    }
+    </style>
+</head>
+<body>
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo">artisanConnect</a>
+
+      <button type="button" class="mobile-menu-toggle" id="mobile-menu-toggle" aria-expanded="false" aria-controls="main-nav">
+        Menu
+      </button>
+
+      <nav id="main-nav" class="main-nav" >
+        <a href="search.html">Find a Professional</a>
+         <a href="index.html"> Category</a>
+        <a href="auth.html" id="nav-auth">Log in </a>
+        <a href="auth.html" class="btn"> Sign Up </a>
+      </nav>
+    </div>
+
+  </header>
+
+  <main id="main-content" class="container">
+      <div>
+      <nav class="breadcrumb">
+        <a href="index.html"> Home </a> /
+        <a href="search.html?category=Electrical"> Electrical</a> /
+        <span > Kwame Mensah </span>
+      </nav>
+      </div>
+    <div class="profile-layout">
+      <section class="profile-main">
+        <div class="profile-header">
+          <img id="artisan-avatar" src="lk.jpg" alt="kwame profile photo" class="card-photo">
+          <div>
+            <h1 id="artisan-name">Kwame Mensah</h1><span class="badge badge-verified" >✓ Verified</span>
+            <p id="artisan-category">Electrician &middot; Kumasi, Ashanti</p>
+            <p class="rating"> 
+              <span class="stars">★ ★ ★ ★ ★ </span> 4.8
+            <span class="reviews"> (24 reviews)</span>
+            <span id="artisan-availability" class="badge badge-available">Available</span>
+          </div>
+        </div>
+
+        <section class="profile-section" >
+          <h2 id="bio-heading">Electrical installations, house wiring, fault detection and repairs.</h2>
+          <p id="artisan-bio"> Experience: 7 years &middot; Works in: Kumasi, Ejisu &middot; Languages: Twi & English</p>
+        </section>
+
+        <section class="profile-section" >
+          <h2 id="skills-heading">Skills</h2>
+          <ul class="skills">
+             <li class="chip"> Wiring </li>
+             <li class="chip"> Repairs </li>
+             <li class="chip"> Installation </li>
+             <li class="chip"> Fault detection </li>
+          </ul>
+        </section>
+
+        <section class="profile-section" >
+          <h2 id="services-heading">Service Offers</h2>
+          <table class="services">
+            <thead>
+              <tr>
+                <th> Services</th><th> Description</th><th> Price</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td> House wirirng</td><td> Full wirirng for rooms and homes </td><td> From GH₵ 150</td>
+              </tr>
+              <tr>
+                <td> Repairs</td><td>Fixing faults, switches and sockets</td><td> Quotation</td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+
+        <section class="profile-section">
+          <h2>Portfolio</h2>
+          <div class="portfolio">
+            <figure>
+              <img src="wiring.jpg" alt="Rewired apartment in Ayeduase">
+              <figcaption> Apartment rewiring, Ayeduase</figcaption>
+            </figure>
+            <figure>
+              <img src="light.jpg" alt="Outdoor security lights">
+              <figcaption>Outdoor security lighting</figcaption>
+            </figure>
+            <figure>
+              <img src="repair.jpg" alt="Fixing faults">
+              <figcaption> Fixing a faulty sockets at Lienda Ville</figcaption>
+            </figure>
+            <figure>
+              <img src="camera.jpg" alt="Installing cameras for security">
+              <figcaption> Camera Installation in Apemso </figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section class="profile-section" >
+          <h2 id="heading">Reviews ★ 
+            <span id="review-rating"> 4.8</span> &middot;
+          <span id="review-count"> 24 </span> reviews
+          </h2>
+          <div class="reviews">
+            <article class="review">
+               <p>
+                <strong> Precious Adusei</strong>
+                <span class="stars"> ★ ★ ★ ★ ★ </span> &middot;
+                <span> 12 Dec 2026</span> &middot;
+                <span class="done"> Completed booking</span>
+               </p>
+               <p> He came on time and fixed my flickering lights nicely.</p>
+            </article>
+            <article class="review">
+               <p>
+                <strong> Amono Wilfred</strong>
+                <span class="stars"> ★ ★ ★ ★ ★ </span> &middot;
+                <span> 17 Dec 2026</span> &middot;
+                <span class="done"> Completed booking</span>
+               </p>
+               <p>Changed all my sockets in  one afternoon. I will book him again.</p>
+            </article>
+            <article class="review">
+               <p>
+                <strong> Blessing Yankey</strong>
+                <span class="stars"> ★ ★ ★ ★ ☆  </span> &middot;
+                <span> 10 Nov 2026</span> &middot;
+                <span class="done"> Completed booking</span>
+               </p>
+               <p> Good job on the wiring, but the price was too high.</p>
+            </article>
+          </div>
+        </section>
+      </section>
+
+      <aside class="booking-card" >
+        <p id="starting-price" class="small-text"> From </p>
+        <p class="price">  GH₵ <span id="artisan-price"> 150</span></p>
+        <p class="small-text"> Usually replies in a day</p>
+        <a href="request.html" class="btn btn-clay">Request a Service</a>
+        <p class="small-text"> Location: <span id="ar-location"> Kumasi</span></p>
+        <p class="small-text"> Phone shown after acceptance</p>
+      </aside>
+    </div>
+
+    <div id="lightbox-modal" class="modal" hidden  role="dialog">
+      <button type="button" id="lightbox-close" class="close-btn">x</button>
+      <img id="lightbox-image" src="wiring.jpg" alt="Apartment rewiring, Ayeduase">
+    </div>
+  </main>
+   <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 artisanConnect</p>
+      <nav>
+        <a href="info.html">About</a>
+        <a href="info.html#contact">Contact</a>
+        <a href="info.html#faq">Help &amp; FAQs</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

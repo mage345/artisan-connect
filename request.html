@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Request a Service — artisanConnect</title>
+
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <style>
+     .card-photo {
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo">artisanConnect</a>
+
+      <button type="button" class="mobile-menu-toggle" id="mobile-menu-toggle" aria-expanded="false" aria-controls="main-nav">
+        Menu
+      </button>
+
+      <nav id="main-nav" class="main-nav">
+        <a href="search.html">Find a Professional</a>
+        <a href="notifications.html" class="bell-notification">
+          🔔 <span class="bell-count" id="unread-count"></span>
+        </a>
+        <a href="customer-dashboard.html" class="user-menu">  <span id="user-name"> Osei Frimpong</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="container">
+    <a href="artisan.html"> ← Back to profile </a>
+    <h1>Request a Service</h1>
+    <p id="required">* Required </p>
+
+  <div class="request-layout">
+    <div>
+     <form id="booking-request-form" class="form-card">
+      <div class="form-group">
+        <label for="customer-name">Your Name * </label>
+        <input type="text" id="customer-name" name="name"  value="Osei Frimpong" readonly>
+      </div>
+
+      <div class="form-group">
+        <label for="job-title">Service Requested * </label>
+        <select id="job-title" name="title" required>
+          <option value="">Select a service</option>
+          <option value="Electrical Repairs">Electrical Repairs</option>
+          <option value="Wiring">Wiring</option>
+          <option value="Installations">Installations</option>
+        </select>
+          <p class="error" id="service-error" hidden> ⚠ Select a service. </p>
+      </div>
+
+      <div class="form-group">
+        <label for="job-description">Describe the problem or work *</label>
+        <textarea id="job-description" name="description" rows="4" required placeholder="e.g. My bedroom light keeps switching off."></textarea>
+      </div>
+
+      <div class="form-group">
+        <label for="job-location">Location * </label>
+        <input type="text" id="job-location" name="location" required placeholder="Area, Town">
+      </div>
+
+      <div class="form-group">
+        <label for="preferred-date">Preferred Date * </label>
+        <input type="date" id="preferred-date" name="preferredDate" required>
+      </div>
+
+      <div class="form-group">
+        <label for="preferred-time">Time (optional)</label>
+        <select id="preferred-time" name="preferredTime">
+          <option value="">Anytime</option>
+          <option value="morning">Morning </option>
+          <option value="afternoon">Afternoon</option>
+          <option value="evening">Evening</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="more-information">Additional Information (optional)</label>
+        <textarea id="more-information" name="info" rows="4"></textarea>
+      </div>
+
+      <div class="form-group">
+        <label for="job-photos">Photos (optional)</label>
+        <input type="file" id="job-photos" name="photos" accept=".jpg,.jpeg,.png" multiple>
+        <p class="small-text" > Upload up to 3 photos &middot; JPG, PNG &middot; max 5 MB each</p>
+        <div id="photo-preview" class="grid"></div>
+      </div>
+
+      <button type="submit" class="btn btn-dark">Submit Request</button>
+      <a href="artisan.html" class="btn btn-outline">Cancel</a>
+    </form>
+    <section id="request-confirmation" class="card" hidden>
+     <p>✓ Your service request has been submitted. Status: <span class="badge">Pending</span></p>
+     <a href="customer-dashboard.html" class="btn">View my bookings</a>
+    </section>
+    </div>
+
+    <aside class="artisan-summary">
+      <img id="artisan-avatar" src="lk.jpg" alt="Kwame Mensah profile photo" class="card-photo">
+          <div>
+            <h2 id="artisan-name">Kwame Mensah</h2>
+            <p id="artisan-category">Electrician &middot; Kumasi</p>
+            <p class="rating"> 
+              <span class="stars">★ ★ ★ ★ ★ </span> 4.8
+            <span class="reviews"> (24 reviews)</span>
+            </p>
+          </div>
+    </aside>
+  </div>
+  </main>
+    <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 artisanConnect</p>
+      <nav>
+        <a href="info.html">About</a>
+        <a href="info.html#contact">Contact</a>
+        <a href="info.html#faq">Help &amp; FAQs</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

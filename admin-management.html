@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Management — artisanConnect</title>
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+  <div class="dashboard-layout">
+    <aside class="sidebar">
+      <a href="index.html" class="brand-logo">artisanConnect</a>
+      <p class="small-text">ADMIN</p>
+     <nav id="main-nav">
+      <a href="admin-dashboard.html">Overview</a>
+      <a href="admin-management.html#users" class="active">Users</a>
+      <a href="admin-management.html#artisans">Artisans</a>
+      <a href="admin-management.html#customers">Customers</a>
+      <a href="admin-management.html#bookings">Bookings</a>
+      <a href="admin-management.html#categories">Categories</a>
+      <a href="admin-management.html#reviews">Reviews</a>
+      <a href="admin-dashboard.html#reports">Reports</a>
+      <a href="settings.html">Settings</a>
+    </nav>
+    </aside>
+    <main id="main-content" class="container">
+      <h1> Admin Management</h1>
+      <section id="users" class="admin-section">
+       <h2>Users</h2>
+        <div class="toolbar">
+        <input type="search" id="user-search" placeholder="Search by name or email">
+        <select id="user-role">
+         <option value="">Role: All</option>
+         <option value="customer">Customer</option>
+         <option value="artisan">Artisan</option>
+        </select>
+        <select id="user-status">
+         <option value="">Status: All</option>
+         <option value="active">Active</option>
+         <option value="awaiting">Awaiting</option>
+         <option value="suspended">Suspended</option>
+        </select>
+       </div>
+       <table>
+        <thead>
+         <tr>
+          <th>Name</th>
+          <th>Role</th>
+          <th>Joined</th>
+          <th>Status</th>
+          <th>Actions</th></tr>
+        </thead>
+        <tbody>
+         <tr>
+          <td>Ama Osei</td>
+          <td>Customer</td>
+          <td>06 Nov 26</td>
+          <td><span class="badge badge-active">✓ Active</span></td>
+          <td><button type="button">View</button> &middot; <button type="button">Suspend</button></td>
+         </tr>
+         <tr>
+           <td>Yaw Boateng</td>
+           <td>Artisan</td>
+           <td>03 Nov 26</td>
+           <td><span class="badge badge-awaiting">◷ Awaiting</span></td>
+           <td><button type="button">Approve</button> &middot; <button type="button">Reject</button></td>
+         </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="artisans" class="admin-section">
+      <h2>Artisans</h2>
+      <div class="toolbar">
+      <input type="search" placeholder="Search by name or profession">
+      <select>
+       <option value="">Status: All</option>
+       <option value="verified">Verified</option>
+       <option value="awaiting">Awaiting</option>
+       <option value="suspended">Suspended</option>
+      </select>
+      </div>
+      <table>
+        <thead>
+          <tr>
+            <th>Name</th>
+            <th>Profession</th>
+            <th>Joined</th>
+            <th>Status</th>
+            <th>Actions</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Kwame Mensah</td>
+            <td>Electrical</td>
+            <td>01 Nov 26</td>
+            <td><span class="badge badge-awaiting">◷ Awaiting</span></td>
+            <td><button type="button">Approve</button> &middot; <button type="button">Reject</button></td>
+          </tr>
+          <tr>
+            <td>Ama Boateng</td>
+            <td>Plumbing</td>
+            <td>02 Nov 26</td>
+            <td><span class="badge badge-active">✓ Active</span></td>
+            <td><button type="button">View</button> &middot; <button type="button">Suspend</button></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="customers" class="admin-section">
+      <h2>Customers</h2>
+      <div class="toolbar">
+      <input type="search" placeholder="Search by name or email">
+      <select>
+        <option value="">Status: All</option>
+        <option value="active">Active</option>
+        <option value="suspended">Suspended</option>
+      </select>
+      </div>
+      <table>
+        <thead>
+          <tr>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Joined</th>
+            <th>Status</th>
+            <th>Actions</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Abena Ofori</td>
+            <td>abena@example.com</td>
+            <td>05 Nov 26</td>
+            <td><span class="badge badge-active">✓ Active</span></td>
+            <td><button type="button">View</button> &middot; <button type="button">Suspend</button></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+    <section id="bookings" class="admin-section">
+      <h2>Bookings</h2>
+      <div class="toolbar">
+      <input type="search" placeholder="Search by ID, customer or artisan">
+      <select>
+       <option value="">Status: All</option>
+       <option value="pending">Pending</option>
+       <option value="accepted">Accepted</option>
+       <option value="completed">Completed</option>
+       <option value="declined">Declined</option>
+       <option value="cancelled">Cancelled</option>
+      </select>
+      </div>
+      <table>
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Customer</th>
+            <th>Artisan</th>
+            <th>Service</th>
+            <th>Date</th>
+            <th>Status</th>
+            <th>Actions</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>#0001</td>
+            <td>Ama Osei</td>
+            <td>Kwame Mensah</td>
+            <td>Electrical Repairs</td>
+            <td>15 Nov 26</td>
+            <td><span class="badge badge-pending">◷ Pending</span></td>
+            <td><button type="button">View</button></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="categories" class="admin-section">
+      <h2>Categories</h2>
+      <div class="toolbar">
+       <input type="search" placeholder="Search categories">
+      </div>
+      <label for="category-icon">Icon</label>
+      <input type="file" id="category-icon" accept="image/*">
+      <table>
+        <thead>
+          <tr>
+            <th>Name</th>
+            <th>Description</th>
+            <th>Actions</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Electrical</td>
+            <td>Electrical services including wiring, repairs, and installations.</td>
+            <td><button type="button">Edit</button> &middot; <button type="button">Delete</button></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="reviews" class="admin-section">
+      <h2>Reviews</h2>
+      <div class="toolbar">
+      <input type="search" placeholder="Search by customer or artisan">
+      <select>
+       <option value="">Rating: All</option>
+       <option value="5">5 stars</option>
+       <option value="4">4 stars</option>
+       <option value="3">3 stars and below</option>
+      </select>
+      </div>
+      <table>
+        <thead>
+          <tr>
+            <th>Customer</th>
+            <th>Artisan</th>
+            <th>Service</th>
+            <th>Rating</th>
+            <th>Comment</th>
+            <th>Date</th>
+            <th>Actions</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Ama Osei</td>
+            <td>Kwame Mensah</td>
+            <td>Electrical Repairs</td>
+            <td>★★★★☆</td>
+            <td>Great service, very professional.</td>
+            <td>16 Nov 26</td>
+            <td><button type="button">View</button> &middot; <button type="button">Delete</button></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+    
+    <dialog id="suspend-dialog">
+     <form method="dialog">
+      <label for="suspend-reason" required>Suspend account? Reason *</label>
+      <input type="text" id="suspend-reason" name="reason" placeholder="Required, saved to the activity log" required>
+      <button type="button">Cancel</button>
+      <button type="submit" class="btn btn-dark">Suspend</button>
+     </form>
+    </dialog>
+   </main>
+  </div>
+   <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 artisanConnect</p>
+      <nav>
+        <a href="info.html">About</a>
+        <a href="info.html#contact">Contact</a>
+        <a href="info.html#faq">Help &amp; FAQs</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

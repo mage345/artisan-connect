@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title> artisanConnect — Find Trusted Professionals</title>
+
+  <!--CSS -->
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <style>
+    .card-photo {
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+  </style>
+</head>
+<body>
+  <!-- Heading -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo">artisanConnect</a>
+
+      <button type="button" class="mobile-menu-toggle" id="mobile-menu-toggle">
+        Menu
+      </button>
+
+      <nav id="main-nav" class="main-nav">
+        <a href="search.html">Find a Professional</a>
+
+        <a href="info.html">How It Works</a>
+        <a href="auth.html"> Become an artisan </a>
+
+        <a href="auth.html" id="nav-auth">Log in </a>
+        <a href="auth.html" class="btn"> Sign Up </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- search bar -->
+    <section class="hero" >
+      <div class="container">
+        <h1 id="hero-title"> Find a professional for your job</h1>
+        <p> You can find the right professionals for your service.</p>
+
+        <form id="home-search-form" class="search-bar" action="search.html" method="GET">
+          <input type="search" id="home-search-query" name="q" placeholder="What service do you need? (e.g., Plumber, Carpenter)">
+          
+          <input type="text" id="home-search-location" name="location" placeholder="Location">
+
+          <button type="submit" class="btn btn-clay">Search</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="section" id="categories" >
+      <div class="container">
+        <h2 id="categories-heading">Popular Categories</h2>
+        <div id="categories-grid" class="grid">
+          <a href="search.html?category=Electrical" class="category">Electrical</a>
+          <a href="search.html?category=Plumbing" class="category">Plumbing</a>
+          <a href="search.html?category=Carpentry" class="category">Carpentry</a>
+          <a href="search.html?category=Painting" class="category">Painting</a>
+          <a href="search.html?category=Hair & Beauty" class="category"> Hair & Beauty</a>
+          <a href="search.html#category" class="category">View all </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Artisans -->
+    <section class="section" >
+      <div class="container">
+        <div class="section-header">
+          <h2 id="featured-heading">Featured Professionals</h2>
+          <a href="search.html">View all</a>
+        </div>
+        <div id="featured-artisans" class="grid">
+          <article class="artisan-card">
+            <div class="top">
+              <img src="lk.jpg" alt="Kwame Mensah" class="card-photo">
+            <div>
+            <h3> Kwame Mensah</h3>
+            <p class="mid"> Electrician &middot; Kumasi</p>
+            </div>
+            </div>
+            <div class="badges">
+              <span class="badge badge-available" >● Available</span>
+              <span class="badge badge-verified" >✓ Verified</span>
+            </div>
+            <p class="rating"> 
+              <span class="stars">★ ★ ★ ★ ★ </span> 4.8
+            <span class="reviews"> (24 reviews)</span>
+          </p>
+          <p class="bio"> Electrical installations, house wiring, fault detection and repairs.</p>
+          <ul class="skills">
+            <li class="chip">Wiring </li>
+            <li class="chip">Repairs </li>
+            <li class="chip">Installation </li>
+          </ul>
+          <div class="footer">
+            <p class="price"><small>From</small> GH₵ 150 </p>
+            <a href="artisan.html" class="btn btn-dark"> View Profile</a>
+            </div>
+          </article>
+          <article class="artisan-card">
+            <div class="top">
+              <img src="lk.jpg" alt="Mage Houston" class="card-photo">
+            <div>
+            <h3>  Mage Houston </h3>
+            <p class="mid"> Painter &middot; Accra</p>
+            </div>
+            </div>
+            <div class="badges">
+              <span class="badge badge-available" >● Available</span>
+              <span class="badge badge-verified" >✓ Verified</span>
+            </div>
+            <p class="rating"> 
+              <span class="stars">★ ★ ★ ★ ★</span> 4.9
+            <span class="reviews"> (100 reviews)</span>
+          </p>
+          <p class="bio"> Painting, Glass sculpturing, clay molding and all kinds of arts.</p>
+          <ul class="skills">
+            <li class="chip">Drawing </li>
+            <li class="chip">Graffiti </li>
+            <li class="chip">Glass Moulding </li>
+          </ul>
+          <div class="footer">
+            <p class="price"><small>From</small> GH₵ 500 </p>
+            <a href="artisan.html" class="btn btn-dark"> View Profile</a>
+            </div>
+          </article>
+          <article class="artisan-card">
+            <div class="top">
+              <img src="lk.jpg" alt=" Piesie Esther" class="card-photo">
+            <div>
+            <h3>  Piesie Esther </h3>
+            <p class="mid"> Hair Stylist &middot;  Kumasi</p>
+            </div>
+            </div>
+            <div class="badges">
+              <span class="badge badge-available" >● Available</span>
+              <span class="badge badge-verified" >✓ Verified</span>
+            </div>
+            <p class="rating"> 
+              <span class="stars">★ ★ ★ ★ ★ </span> 4.8
+            <span class="reviews"> (12 reviews)</span>
+          </p>
+          <p class="bio"> All kinds of braids and beauty (weddings, funeral, birthdays). </p>
+          <ul class="skills">
+            <li class="chip">Nails</li>
+            <li class="chip">Wig installation</li>
+            <li class="chip">Make-up </li>
+          </ul>
+          <div class="footer">
+            <p class="price"><small>From</small> GH₵ 100 </p>
+            <a href="artisan.html" class="btn btn-dark"> View Profile</a>
+            </div>
+          </article> 
+      </div>
+      </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="section" >
+      <div class="container">
+        <h2 id="how-it-works-heading">How artisanConnect Works</h2>
+        <div class="grid">
+          <article class="step">
+            <h3>1. Find a professional</h3>
+            <p> Search for your preferred artisan by category, location, rating, and pricing.</p>
+          </article>
+          <article class="step">
+            <h3>2. Request a Service</h3>
+            <p>Describe your job and upload up to 3 photos directly on the artisan's profile.</p>
+          </article>
+          <article class="step">
+            <h3>3. Get It Done</h3>
+            <p>Track your booking status from pending to completed and leave a review.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 artisanConnect</p>
+      <nav>
+        <a href="info.html">About</a>
+        <a href="info.html#contact">Contact</a>
+        <a href="info.html#faq">Help &amp; FAQs</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

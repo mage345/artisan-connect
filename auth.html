@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login / Sign up — artisanConnect</title>
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo">artisanConnect</a>
+      <nav id="main-nav" class="main-nav">
+        <a href="search.html">Find a professional </a>
+        <a href="info.html">How it works</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="container">
+    <div class="auth-card">
+    <div class="tabs">
+      <button type="button" id="tab-login" class="tab active" >Log in</button>
+      <button type="button" id="tab-signup" class="tab">Sign up</button>
+    </div>
+
+    <form id="login-form" class="form-card">
+      <h1>Welcome back</h1>
+      <div class="form-group">
+        <label for="login-email">Email address</label>
+        <input type="email" id="login-email" name="email"  placeholder="name@example.com" required>
+      </div>
+      <div class="form-group">
+        <label for="login-password">Password</label>
+        <input type="password" id="login-password" name="password" placeholder="......." required><button type="button"> Show </button>
+      </div>
+      <div class="form-group">
+        <input type="checkbox" id="remember-me" name="remember" value="Remember me"> Remember me
+        <a href="info.html#contact"> Forgot password?</a>
+      </div>
+      <button type="submit" class="btn btn-clay">Log in</button>
+      <p id="login-error" class="error" hidden> ⚠ Wrong email or password.</p>
+    </form>
+
+    <form id="signup-form" class="form-card" hidden>
+      <fieldset>
+        <legend> I want to * </legend>
+        <label class="role-option">
+          <input type="radio" name="role" value="customer" checked>
+          Hire a professional <small> Customer </small>
+        </label>
+        <label class="role-option">
+          <input type="radio" name="role" value="Artisan">
+          Offer my skills  <small> Artisan </small>
+        </label>
+      </fieldset>
+      <div class="form-row">
+      <div class="form-group">
+        <label for="signup-name">Full name *</label>
+        <input type="text" id="signup-name" name="name" required>
+      </div>
+      <div class="form-group">
+        <label for="signup-phone">Phone *</label>
+        <input type="tel" id="signup-phone" name="phone" placeholder="0240000000" required>
+      </div>
+      </div>
+      <div class="form-row">
+      <div class="form-group">
+        <label for="signup-email">Email *</label>
+        <input type="email" id="signup-email" name="email" placeholder="name@example.com" required>
+      </div>
+      <div class="form-group">
+        <label for="signup-password">Password *</label>
+        <input type="password" id="signup-password" name="password" placeholder="8+ characters" minlength="8" required>
+      </div>
+      </div>
+       <div class="form-group">
+        <label for="signup-confirm">Confirm * </label>
+        <input type="password" id="signup-confirm" name="confirm" placeholder="Repeat" minlength="8" required>
+      </div>
+      <div id="artisan-fields" hidden>
+       <div class="form-row">
+         <div class="form-group">
+          <label for="signup-profession">Profession *</label>
+           <select id="signup-profession" name="profession">
+             <option value="">Artisans only</option>
+             <option value="Electrician">Electrician</option>
+             <option value="Plumber">Plumber</option>
+             <option value="Carpenter">Carpenter</option>
+             <option value="Painter">Painter</option>
+             <option value="Hair stylist">Hair stylist</option>
+           </select>
+         </div>
+         <div class="form-group">
+           <label for="signup-location">Location *</label>
+             <input type="text" id="signup-location" name="location" placeholder="Town, region">
+          </div>
+         </div>
+       </div>
+      <button type="submit" class="btn btn-clay">Create customer account</button>
+      <p id="signup-error" class="error" hidden> Password do not match.</p>
+    </form>
+    </div>
+  </main>
+   <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 artisanConnect</p>
+      <nav>
+        <a href="info.html">About</a>
+        <a href="info.html#contact">Contact</a>
+        <a href="info.html#faq">Help &amp; FAQs</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

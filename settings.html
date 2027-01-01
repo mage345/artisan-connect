@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Settings — artisanConnect</title>
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo">artisanConnect</a>
+      <button type="button" id="mobile-menu-toggle" class="mobile-menu-toggle" aria-expanded="false" aria-controls="main-nav">Menu</button>
+      <nav id="main-nav" class="main-nav">
+        <a href="search.html">Find professionals</a>
+        <a href="customer-dashboard.html">My Bookings</a>
+        <a href="notifications.html" id="nav-notifications">🔔 <span id="unread-count" class="badge" >2</span></a>
+        <a href="customer-dashboard.html" class="user-menu">  <span id="user-name"> Osei Frimpong</span></a>
+      </nav>
+    </div>
+  </header>
+  <main id="main-content" class="container">
+  <h1>Settings</h1>
+
+  <section id="account" class="settings-section">
+    <h2>Account</h2>
+    <form>
+      <div class="form-row">
+        <div class="form-group">
+          <label for="set-name">Full name</label>
+          <input type="text" id="set-name" name="name" value="Osei Frimpong">
+        </div>
+        <div class="form-group">
+          <label for="set-phone">Phone</label>
+          <input type="tel" id="set-phone" name="phone" value="024 000 0000">
+        </div>
+      </div>
+      <div class="form-group">
+        <label for="set-email">Email</label>
+        <input type="email" id="set-email" name="email" value="osei@example.com">
+      </div>
+      <button type="submit" class="btn btn-dark">Save changes</button>
+    </form>
+  </section>
+
+  <section id="password" class="settings-section">
+    <h2>Password</h2>
+    <form>
+      <div class="form-group">
+        <label for="current-password">Current password</label>
+        <input type="password" id="current-password" name="current_password" required>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label for="new-password">New password</label>
+          <input type="password" id="new-password" name="new_password" minlength="8" placeholder="8+ characters" required>
+        </div>
+        <div class="form-group">
+          <label for="confirm-new-password">Confirm</label>
+          <input type="password" id="confirm-new-password" name="confirm_password" minlength="8" required>
+        </div>
+      </div>
+      <button type="submit" class="btn btn-dark">Update password</button>
+    </form>
+  </section>
+
+  <section id="privacy" class="settings-section">
+    <h2>Privacy</h2>
+    <label><input type="checkbox" name="public_profile" checked> Show my profile in search (artisans)</label>
+    <label><input type="checkbox" name="show_phone" checked> Show my phone only after a booking is accepted</label>
+  </section>
+
+  <section id="notifications" class="settings-section">
+    <h2>Notifications</h2>
+    <label><input type="checkbox" name="notify_bookings" checked> Booking updates</label>
+    <label><input type="checkbox" name="notify_reviews" checked> New reviews</label>
+    <label><input type="checkbox" name="notify_admin"> Messages from artisanConnect</label>
+  </section>
+
+  <section id="danger-zone" class="settings-section">
+    <a href="index.html" class="btn btn-outline">Log out</a>
+    <button type="button" class="btn btn-red">Delete account</button>
+  </section>
+
+  <dialog id="delete-dialog">
+    <h2>Delete your account?</h2>
+    <p>This removes your profile and bookings. It can't be undone.</p>
+    <button type="button" class="btn btn-red">Yes, delete</button>
+    <button type="button" class="btn btn-outline">Cancel</button>
+  </dialog>
+</main>
+ <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 artisanConnect</p>
+      <nav>
+        <a href="info.html">About</a>
+        <a href="info.html#contact">Contact</a>
+        <a href="info.html#faq">Help &amp; FAQs</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

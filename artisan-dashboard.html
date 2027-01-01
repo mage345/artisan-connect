@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Artisan Dashboard — artisanConnect</title>
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+
+  <style>
+        .booking-photos img {
+      width: 120px;
+      height: 90px;
+      object-fit: cover;
+
+    }
+  </style>
+</head>
+<body>
+  <div class="dashboard-layout">
+    <aside class="sidebar">
+      <a href="index.html" class="brand-logo">artisanConnect</a>
+      <nav>
+        <a href="artisan-dashboard.html">Overview</a>
+        <a href="artisan-dashboard.html" class="active">Booking requests</a>
+        <a href="profile-edit.html#services">My services</a>
+        <a href="profile-edit.html#portfolio">My portfolio</a>
+        <a href="profile-edit.html">My profile</a>
+        <a href="artisan.html#reviews">Reviews</a>
+        <a href="notifications.html">Notifications</a>
+        <a href="settings.html">Settings</a>
+      </nav>
+      <a href="index.html">Log out</a>
+    </aside>
+
+
+  <main id="main-content" class="container">
+    <h1>Booking requests</h1>
+       <div class="stats">
+      <div class="stat">
+        <p>Total requests</p>
+        <p id="count-total">8</p>
+      </div>
+      <div class="stat">
+        <p>◷ Pending</p>
+        <p id="count-pending">3</p>
+      </div>
+      <div class="stat">
+        <p>✓ Accepted</p>
+        <p id="count-accepted">2</p>
+      </div>
+      <div class="stat">
+        <p>✓ Completed</p>
+        <p id="count-completed">3</p>
+      </div>
+    </div>
+
+    <div id="artisan-status-tabs" class="chips-container" role="tablist">
+      <button type="button" class="chip active" data-status="pending" aria-selected="true">Pending</button>
+      <button type="button" class="chip" data-status="accepted">Accepted</button>
+      <button type="button" class="chip" data-status="completed">Completed</button>
+      <button type="button" class="chip" data-status="declined">Declined</button>
+      <button type="button" class="chip" data-status="cancelled">Cancelled</button>
+    </div>
+    <div class="table">
+      <table id="artisan-bookings-table">
+        <thead>
+          <tr>
+            <th>Customer</th>
+            <th>Service</th>
+            <th>Date</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody>
+         <tr>
+           <td>Osei Frimpong</td>
+           <td>House wiring</td>
+           <td>15 Oct </td>
+           <td> ◷ Pending</td>
+         </tr>
+          <tr>
+            <td> Abena Mensah</td>
+            <td>Electrical Repairs</td>
+            <td>20 Oct </td>
+            <td>◷ Pending</td>
+          </tr>
+          <tr>
+            <td>Bob Johnson</td>
+            <td>Painting</td>
+            <td>25 Dec </td>
+            <td>◷ Pending</td>
+          </tr>
+        </tbody>
+      </table>
+      <aside class="request-details">
+        <h2>Request details</h2>
+        <p> Osei Frimpong</p>
+        <p> Ayeduase, Kumasi</p>
+        <p> Preferred: 22 Dec, Afternoon</p>
+        <p> My bedroom light keeps flickering and switching off.</p>
+        <div class="booking-photos">
+          <img src="repair.jpg" alt="Photo of the issue 1">
+          <img src="wiring.jpg" alt="Photo of the issue 2">
+        </div>
+        <div class="actions">
+          <button type="button" id="accept-btn" class="btn btn-dark">Accept</button>
+          <button type="button" id="decline-btn" class="btn btn-outline">Decline</button>
+        </div>
+      </aside>
+    </div>
+    <p id="artisan-bookings-empty" class="empty-state" hidden>No jobs in this tab.</p>
+    <dialog id="decline-dialog">
+      <h2>Decline this request?</h2>
+      <label for="decline-reason">Reason (optional)</label>
+      <textarea id="decline-reason" name="reason" rows="3"></textarea>
+      <button type="button" class="btn btn-red">Yes, decline</button>
+      <button type="button" class="btn btn-outline">Back</button>
+    </dialog>
+
+  </main>
+  </div>
+   <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 artisanConnect</p>
+      <nav>
+        <a href="info.html">About</a>
+        <a href="info.html#contact">Contact</a>
+        <a href="info.html#faq">Help &amp; FAQs</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

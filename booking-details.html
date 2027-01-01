@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Booking Details — artisanConnect</title>
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+
+  <style>
+     .card-photo {
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo">artisanConnect</a>
+      <nav id="main-nav" class="main-nav">
+        <a href="search.html">Find professionals</a>
+        <a href="customer-dashboard.html">My Bookings</a>
+        <a href="notifications.html" id="nav-notifications">🔔 <span id="unread-count" class="badge" >2</span></a>
+        <a href="customer-dashboard.html" class="user-menu">  <span id="user-name"> Osei Frimpong</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="container">
+    <a href="customer-dashboard.html">← My Bookings</a>
+    <h1 id="booking-title">Booking #0003 &middot; Glass Sculpture</h1>
+    <span class="badge badge-completed">✓ Completed</span>
+
+    <section class="booking-section">
+      <h2> Details</h2>
+      <p> Location: East Legon, Accra &middot; Preferred: 10 Dec 2026, Afternoon</p>
+    </section>
+
+    <section class="booking-section">
+      <h2>Description</h2>
+      <p> I need a glass sculpture for my living room. It should be modern and elegant, preferably in blue and green tones. The size should be around 60cm tall. </p>
+    </section>
+
+    <section class="booking-section">
+      <h2> Photos</h2>
+      <div class="booking-photos">
+        <img src="wiring.jpg" alt="Glass sculpture reference">
+        <img src="light.jpg" alt="Living room reference">
+      </div>
+    </section>
+
+    <section id="review" class="booking-section">
+      <h2>Leave a Review</h2>
+      <form id="review-form">
+        <fieldset>
+          <legend> Rating *</legend>
+          <label><input type="radio" name="rating" value="1" required> ★ </label>
+          <label><input type="radio" name="rating" value="2" required> ★★ </label>
+          <label><input type="radio" name="rating" value="3" required> ★★★ </label>
+          <label><input type="radio" name="rating" value="4" required> ★★★★ </label>
+          <label><input type="radio" name="rating" value="5" required> ★★★★★ </label>
+        </fieldset>
+        <textarea id="review-comment" name="comment" rows="3" placeholder="Tell others about the work (optional)"></textarea>
+        <button type="submit" class="btn btn-dark">Submit review</button>
+        <p id="review-error" class="error" hidden> ⚠ Please choose a rating</p>
+        </form>
+
+        <div id="review-done" hidden>
+          <p> <span class="stars">★★★★★</span> &middot; 12 Dec 2026</p>
+          <p> Beautifull work,and was delivered on time.</p>
+          <p class="small-text">Thank you! Each can be reviewed once.</p>
+        </div>
+      </section>
+      <aside class="booking-aside">
+        <div>
+        <img  src="lk.jpg" alt="Mage Houston profile photo" class="card-photo">
+          <h2>Mage Houston</h2>
+          <p >Painter &middot; Accra</p>
+          <a href="artisan.html"> View profile</a>
+        </div>
+        <div class="aside-card">
+          <h2>Status History</h2>
+          <ol type="" class="status-history">
+          <li>● Submitted &middot; 20 Sep</li>
+           <li>● Accepted &middot; 22 Sep</li>
+           <li>● Completed &middot; 10 Dec</li>
+          </ol>
+        </div>
+      </aside>
+  </main>
+  <div id="cancel" hidden>
+    <button type="button" class="btn btn-red"> Cancel request</button>
+  </div>
+  <dialog id="cancel-dialog">
+      <h2>Cancel this request</h2>
+      <p>The artisan will be told of the cancellation. This action cannot be undone.</p>
+      <div class="dialog-actions">
+        <button type="button" id="cancel-confirm"  class="btn btn-outline">Yes, cancel request</button>
+        <button type="button"  id="cancel-keep" class="btn btn-dark">No, keep it</button>
+      </div>
+    </dialog>
+    <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 artisanConnect</p>
+      <nav>
+        <a href="info.html">About</a>
+        <a href="info.html#contact">Contact</a>
+        <a href="info.html#faq">Help &amp; FAQs</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

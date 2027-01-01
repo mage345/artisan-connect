@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Find a professional - artisanConnect </title>
+
+  <!-- Shared CSS -->
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <style>
+    .card-photo {
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo">artisanConnect</a>
+
+      <button type="button" class="mobile-menu-toggle" id="mobile-menu-toggle" aria-expanded="false" aria-controls="main-nav">
+        Menu
+      </button>
+
+      <nav id="main-nav" class="main-nav">
+        <a href="search.html" aria-current="page">Find a Professional</a>
+
+
+        <a href="index.html#categories">Categories</a>
+
+
+        <a href="auth.html" id="nav-auth">Log in </a>
+        <a href="auth.html" class="btn"> Sign Up </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="container">
+    <h1> Find a professional</h1>
+   <!-- Search -->
+    <form id="search-form" class="search-bar">
+      <input type="search" id="search-query" name="q" placeholder="Search by skill, service, or artisan name">
+       <input type="search" id="location-query" name="location" placeholder="Location">
+      <button type="submit" class="btn btn-clay">Search</button>
+    </form>
+
+    <div class="search-layout">
+      <!-- 5 Filters  -->
+      <aside id="filters-panel" class="filters-panel">
+        <h2>Filters</h2>
+         <a href="search.html"> Clear all </a>
+        <div class="form-group">
+          <h3> Category</h3>
+         <label> <input type="checkbox" name="category" value="Electrical"> Electrical </label> 
+          <label> <input type="checkbox" name="category" value="Plumbing"> Plumbing </label> 
+         <label> <input type="checkbox" name="category" value="Carpentry"> Carpentry </label> 
+         <a href="index.html#categories" > Show all</a>
+        </div>
+        <div class="form-group">
+          <select id="filter-region" name="region">
+            <option value="disabled selected">Region </option>
+            <option value="ashanti">Ashanti </option>
+            <option value="ahafo">Ahafo </option>
+            <option value="bono">Bono </option>
+            <option value="bono-east">Bono-East </option>
+            <option value="central">Central </option>
+            <option value="eastern">Eastern </option>
+            <option value="greater-accra">Greater-Accra </option>
+            <option value="north-east">North-East </option>
+            <option value="northern">Northern </option>
+            <option value="oti">Oti </option>
+            <option value="savannah">Savannah </option>
+            <option value="Upper-west">Upper-West </option>
+            <option value="upper-east">Upper-East </option>
+            <option value="volta">Volta </option>
+            <option value="Western">Western </option>
+            <option value="Western-north">Western-North </option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="filter-location">Location</label>
+          <input type="text" id="filter-location" name="location" placeholder="City or area">
+        </div>
+
+        <div class="form-group">
+          <label for="filter-rating"> Rating</label>
+          <select id="filter-rating" name="rating">
+            <option value="">Any Rating</option>
+            <option value="4">4+ stars</option>
+            <option value="3">3+ stars</option>
+            <option value="2">2+ stars</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="filter-price-min">Price GH₵</label>
+          <input type="number" id="filter-price-max" name="maxPrice" min="0" placeholder="Max">
+          <input type="number" id="filter-price-min" name="minPrice" min="0" placeholder="Min">
+        </div>
+
+        <div class="form-group">
+             <label for="filter-availability">Availability</label>
+             <input type="checkbox" id="filter-availability" name="availability" value="available"> Available now 
+        </div>
+
+        <button type="button" id="apply-filters-btn" class="btn btn-clay">Apply Filters</button>
+      </aside>
+
+      <!-- Results Area -->
+      <section class="results-section">
+        <div class="results-toolbar">
+          <p id="results-count"> 3 professionals found</p>
+
+          <div class="form-group">
+            <label for="sort-select">Sort by</label>
+            <select id="sort-select" name="sort">
+              <option value="relevance">Relevance</option>
+              <option value="rating_high">Highest Rated</option>
+              <option value="price_low">Price: Low to High</option>
+              <option value="price_high">Price: High to Low</option>
+              <option value="newest">Newest</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Filter Chips -->
+        <div id="active-filter-chips" class="chips-container">
+          <span class="chip"> Electrical<button type="button"> x </button></span>
+          <span class="chip"> 4 and above <button type="button"> x </button></span>
+        </div>
+
+        <!-- Artisan Results Cards -->
+        <div id="results-list" class="grid">
+          <article class="artisan-card">
+            <div class="top">
+              <img src="lk.jpg" alt="Kwame Mensah" class="card-photo">
+            <div>
+            <h3> Kwame Mensah</h3>
+            <p class="mid"> Electrician &middot; Kumasi</p>
+            </div>
+            </div>
+            <div class="badges">
+              <span class="badge badge-available" >● Available</span>
+              <span class="badge badge-verified" >✓ Verified</span>
+            </div>
+            <p class="rating"> 
+              <span class="stars">★ ★ ★ ★ ★ </span> 4.8
+            <span class="reviews"> (24 reviews)</span>
+          </p>
+          <p class="bio"> Electrical installations, house wiring, fault detection and repairs.</p>
+          <ul class="skills">
+            <li class="chip">Wiring </li>
+            <li class="chip">Repairs </li>
+            <li class="chip">Installation </li>
+          </ul>
+          <div class="footer">
+            <p class="price"><small>From</small> GH₵ 150 </p>
+            <a href="artisan.html" class="btn btn-dark"> View Profile</a>
+            </div>
+          </article>
+          <article class="artisan-card">
+            <div class="top">
+              <img src="lk.jpg" alt="Mage Houston" class="card-photo">
+            <div>
+            <h3>  Mage Houston </h3>
+            <p class="mid"> Painter &middot; Accra</p>
+            </div>
+            </div>
+            <div class="badges">
+              <span class="badge badge-available" >● Available</span>
+              <span class="badge badge-verified" >✓ Verified</span>
+            </div>
+            <p class="rating"> 
+              <span class="stars">★ ★ ★ ★ ★</span> 4.9
+            <span class="reviews"> (100 reviews)</span>
+          </p>
+          <p class="bio"> Painting, Glass sculpturing, clay molding and all kinds of arts.</p>
+          <ul class="skills">
+            <li class="chip">Drawing </li>
+            <li class="chip">Graffiti </li>
+            <li class="chip">Glass Moulding </li>
+          </ul>
+          <div class="footer">
+            <p class="price"><small>From</small> GH₵ 500 </p>
+            <a href="artisan.html" class="btn btn-dark"> View Profile</a>
+            </div>
+          </article>
+          <article class="artisan-card">
+            <div class="top">
+              <img src="lk.jpg" alt=" Piesie Esther" class="card-photo">
+            <div>
+            <h3>  Piesie Esther </h3>
+            <p class="mid"> Hair Stylist &middot;  Kumasi</p>
+            </div>
+            </div>
+            <div class="badges">
+              <span class="badge badge-available" >● Available</span>
+              <span class="badge badge-verified" >✓ Verified</span>
+            </div>
+            <p class="rating"> 
+              <span class="stars">★ ★ ★ ★ ★ </span> 4.8
+            <span class="reviews"> (12 reviews)</span>
+          </p>
+          <p class="bio"> All kinds of braids and beauty (weddings, funeral, birthdays). </p>
+          <ul class="skills">
+            <li class="chip">Nails</li>
+            <li class="chip">Wig installation</li>
+            <li class="chip">Make-up </li>
+          </ul>
+          <div class="footer">
+            <p class="price"><small>From</small> GH₵ 100 </p>
+            <a href="artisan.html" class="btn btn-dark"> View Profile</a>
+            </div>
+          </article> 
+        </div>
+
+        <div id="results-empty" class="empty-state" hidden>
+          <p>No professionals found for your search.</p>
+        </div>
+
+        <!-- Pagination -->
+        <nav id="pagination" class="pagination">
+          <span class="disabled">Previous</span>
+          <a href="search.html?page1" class="current">1</a>
+          <a href="search.html?page2">2</a>
+          <a href="search.html?page3">3</a>
+          <a href="search.html?page2">Next</a>
+        </nav>
+      </section>
+    </div>
+
+    
+  </main>
+   
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 artisanConnect</p>
+      <nav>
+        <a href="info.html">About</a>
+
+
+        <a href="info.html#contact">Contact</a>
+
+        
+        <a href="info.html#faq">Help &amp; FAQs</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

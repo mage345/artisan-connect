@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Bookings — artisanConnect</title>
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo">artisanConnect</a>
+      <button type="button" id="mobile-menu-toggle" class="mobile-menu-toggle" aria-expanded="false" aria-controls="main-nav">Menu</button>
+      <nav id="main-nav" class="main-nav">
+        <a href="search.html">Find professionals</a>
+        <a href="customer-dashboard.html">My Bookings</a>
+        <a href="notifications.html" id="nav-notifications">🔔 <span id="unread-count" class="badge" >2</span></a>
+        <a href="customer-dashboard.html" class="user-menu">  <span id="user-name"> Osei Frimpong</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="container">
+    <h1>Welcome back, <span id="welcome-name"> Osei Frimpong</span></h1>
+    <p> Track every service request you have sent</p>
+    <a href="search.html" class="btn"> Find a professional</a>
+    <div class="stats">
+      <div class="stat">
+        <p>Total requests</p>
+        <p id="count-total">4</p>
+      </div>
+      <div class="stat">
+        <p>◷ Pending</p>
+        <p id="count-pending">1</p>
+      </div>
+      <div class="stat">
+        <p>✓ Accepted</p>
+        <p id="count-accepted">1</p>
+      </div>
+      <div class="stat">
+        <p>✓ Completed</p>
+        <p id="count-completed">1</p>
+      </div>
+    </div>
+
+    <div id="status-tabs" class="chips-container">
+      <button type="button" class="chip active" data-status="all">All</button>
+      <button type="button" class="chip" data-status="pending">Pending</button>
+      <button type="button" class="chip" data-status="accepted">Accepted</button>
+      <button type="button" class="chip" data-status="completed">Completed</button>
+      <button type="button" class="chip" data-status="declined">Declined</button>
+      <button type="button" class="chip" data-status="cancelled">Cancelled</button>
+    </div>
+
+    <div class="table">
+      <table id="customer-bookings-table">
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Artisan</th>
+            <th>Service</th>
+            <th>Requested</th>
+            <th>Preferred</th>
+            <th>Status</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody id="bookings-tbody">
+          <tr>
+            <td>#0001</td>
+            <td>Kwame Mensah</td>
+            <td>Electrical Repairs</td>
+            <td> 01 Nov  </td>
+            <td>22 Dec </td>
+            <td><span class="badge badge-pending"> ◷ Pending</span></td>
+            <td><a href="booking-details.html?id=#0001">View</a>&middot; 
+            <a href="booking-details.html?id=#0001#cancel">Cancel</a></td>
+          </tr>
+          <tr>
+            <td>#0002</td>
+            <td>Mage Houston</td>
+            <td>Glass Sculptures</td>
+            <td> 20 Sep </td>
+            <td> 10  Dec </td>
+            <td><span class="badge badge-completed">✓ Completed</span></td>
+            <td><a href="booking-details.html?id=#0002">View</a>&middot; 
+            <a href="booking-details.html?id=#0002#review">Review</a></td>
+          </tr>
+          <tr>
+            <td>#0003</td>
+            <td>Piesie Esther</td>
+            <td>Make-Up</td>
+            <td> 10 Nov  </td>
+            <td> 20 Nov </td>
+            <td><span class="badge badge-accepted">✓ Accepted</span></td>
+            <td><a href="booking-details.html?id=#0003">View</a></td>
+          </tr>
+          <tr>
+            <td>0004</td>
+            <td>Oracle</td>
+            <td>Plumbing</td>
+            <td> 25 Dec </td>
+            <td> 02 Jan  </td>
+            <td><span class="badge badge-declined">x Declined</span></td>
+            <td><a href="booking-details.html?id=#0004">View</a>
+          </tr>
+        </tbody>
+      </table>
+      <p id="bookings-empty" class="empty-state" hidden>You have no service requests yet.</p>
+      <a href="search.html" hidden>Find professionals</a>
+    </div>
+  </main>
+   <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 artisanConnect</p>
+      <nav>
+        <a href="info.html">About</a>
+        <a href="info.html#contact">Contact</a>
+        <a href="info.html#faq">Help &amp; FAQs</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Notifications — artisanConnect</title>
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+  <header class="site-header" id="site-header">
+      <div class="container header-inner">
+      <a href="index.html" class="brand-logo">artisanConnect</a>
+      <nav id="main-nav" class="main-nav">
+        <a href="search.html">Find professionals</a>
+        <a href="customer-dashboard.html">My Bookings</a>
+        <a href="notifications.html" id="nav-notifications">🔔 <span id="unread-count" class="badge" >2</span></a>
+        <a href="customer-dashboard.html" class="user-menu">  <span id="user-name"> Osei Frimpong</span></a>
+      </nav>
+      </div>
+  </header>
+
+  <main id="main-content" class="container">
+    <div class="section-header">
+      <h1>Notifications</h1>
+      <button type="button" id="mark-all-read-btn" class="link-btn">Mark all as read</button>
+    </div>
+
+    <div id="notif-tabs" class="chips-container">
+      <button type="button" class="chip active" data-filter="all">All</button>
+      <button type="button" class="chip" data-filter="unread">Unread</button>
+    </div>
+    
+    <ul class="notification-list">
+     <li class="notification unread">
+      <p><strong>● Kwame Mensah accepted your request</strong></p>
+      <p class="small-text">Electrical repair · 2 min ago</p>
+      <a href="booking-details.html?id=#0001">Open booking</a>
+     </li>
+
+     <li class="notification unread">
+      <p><strong>● Booking completed: leave a review</strong></p>
+      <p class="small-text">Glass sculpture · Yesterday</p>
+     <a href="booking-details.html?id=#0002#review">Leave review</a>
+    </li>
+
+    <li class="notification">
+     <p>Your service request was submitted</p>
+     <p class="small-text">Make-up · 3 days ago</p>
+     <a href="booking-details.html?id=#0003">Open booking</a>
+    </li>
+
+    <li class="notification">
+     <p>Oracle declined your request</p>
+     <p class="small-text">Plumbing · 5 days ago</p>
+     <a href="search.html">Find another</a>
+    </li>
+ </ul>
+ <p class="empty-state" id="notif-empty" hidden> You have no notifications yet.</p>
+  </main>
+   <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 artisanConnect</p>
+      <nav>
+        <a href="info.html">About</a>
+        <a href="info.html#contact">Contact</a>
+        <a href="info.html#faq">Help &amp; FAQs</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

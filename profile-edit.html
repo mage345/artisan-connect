@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title> Profile Edit — artisanConnect</title>
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+
+  <style>
+    .card-photo {
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+    .portfolio img {
+      width: 200px;
+      height: 150px;
+      object-fit: cover;
+
+    }
+  </style>
+</head>
+<body>
+<div class="dashboard-layout">
+    <aside class="sidebar">
+      <a href="index.html" class="brand-logo">artisanConnect</a>
+      <nav>
+        <a href="artisan-dashboard.html">Overview</a>
+        <a href="artisan-dashboard.html" >Booking requests</a>
+        <a href="profile-edit.html#services" class="active">My services</a>
+        <a href="profile-edit.html#portfolio">My portfolio</a>
+        <a href="profile-edit.html">My profile</a>
+        <a href="artisan.html#reviews">Reviews</a>
+        <a href="notifications.html">Notifications</a>
+        <a href="settings.html">Settings</a>
+      </nav>
+    </aside>
+
+  <main id="main-content" class="container">
+   <h1> My profile</h1>
+   <p> Visibility:<span class="badge badge-public">● Public</span>
+  <button type="button" class="link-btn">Hide</button></p>
+
+  <div class="completeness">
+    <progress value="80" max="100">80%</progress>
+    <p> Profile 80% complete &middot; add 1 portfolio project to appear in search</p>
+    <a href="artisan.html"> View public profile</a>
+  </div>
+  <div class="form-row">
+    <div class="form-group">
+      <img src="lk.jpg" alt="profile photo" class="card-photo">
+      <input type="file" id="profile-photo" name="profile-photo" accept="image/*">
+    </div>
+    <div class="form-group">
+      <label for="artisan-name">Name *</label>
+      <input type="text" id="artisan-name" name="name" value="Kwame Mensah" required>
+    </div>
+    <div class="form-group">
+      <label for="artisan-profession">Profession * </label>
+      <select id="artisan-profession" name="profession" required>
+        <option value="Electrical" selected>Electrical</option>
+        <option value="Plumbing">Plumbing</option>
+        <option value="Painting">Painting</option>
+        <option value="Carpentry">Carpentry</option>
+        <option value="Hair Styling">Hair Styling</option>
+      </select>
+    </div>
+  </div>
+  <div class="form-row">
+    <div class="form-group">
+      <label for="artisan-phone">Phone *</label>
+      <input type="tel" id="artisan-phone" name="phone" value="0240000000" required>
+    </div>
+    <div class="form-group">
+     <label for="profile-location">Location *</label>
+     <select id="profile-location" name="location" required>
+       <option value="Accra, Greater Accra">Accra, Greater Accra</option>
+       <option value="Kumasi, Ashanti" selected>Kumasi, Ashanti</option>
+       <option value="Tema, Greater Accra">Tema, Greater Accra</option>
+       <option value="Takoradi, Western">Takoradi, Western</option>
+       <option value="Cape Coast, Central">Cape Coast, Central</option>
+       <option value="Tamale, Northern">Tamale, Northern</option>
+       <option value="Koforidua, Eastern">Koforidua, Eastern</option>
+       <option value="Ho, Volta">Ho, Volta</option>
+     </select>
+    </div>
+  </div>
+  <div class="form-group">
+    <label for="artisan-bio"> About me *</label>
+    <textarea id="artisan-bio" name="bio" rows="4" required>Experienced electrician with 5 years of experience in residential and commercial wiring.</textarea>
+  </div>
+  <div class="form-row">
+    <div class="form-group">
+      <label for="year-of-experience">Years of Experience </label>
+      <input type="number" id="year-of-experience" name="experience" min="0">
+    </div>
+    <div class="form-group">
+      <label for="availability">Availability </label>
+      <select id="availability" name="availability">
+        <option value="available" selected>Available</option>
+        <option value="unavailable">Unavailable</option>
+      </select>
+    </div>
+  </div>
+   <ul class="skills">
+    <li class="chip">Wiring <button type="button">x</button></li>
+    <li class="chip">Repairs <button type="button">x</button></li>
+   </ul>
+   <input type="text" id="new-skill" placeholder="Add skill">
+   <button type="button">+ Add skill</button>
+   
+   <section id="portfolio" class="profile-section">
+    <h2>Portfolio</h2>
+    <div class="portfolio">
+    <figure>
+      <img src="wiring.jpg" alt="Apartment rewiring, Ayeduase">
+      <figcaption>Apartment rewiring, Ayeduase</figcaption>
+      <button type="button">Edit</button>
+      <button type="button">Delete</button>
+    </figure>
+    <figure>
+      <img src="light.jpg" alt="Outdoor security lighting">
+      <figcaption>Outdoor security lighting</figcaption>
+      <button type="button">Edit</button>
+      <button type="button">Delete</button>
+    </figure>
+  </div>
+  <button type="button" id="add-project-btn">+ Add project</button>
+
+  <div id="add-project-form" hidden>
+    <h3>New project</h3>
+    <label for="project-title">Title *</label>
+    <input type="text" id="project-title" name="project_title">
+
+    <label for="project-description">Description</label>
+    <textarea id="project-description" name="project_description" rows="3"></textarea>
+
+    <label for="project-date">Date (optional)</label>
+    <input type="date" id="project-date" name="project_date">
+
+    <label for="project-photos">Photos *</label>
+    <input type="file" id="project-photos" name="project_photos" accept=".jpg,.jpeg,.png" multiple>
+
+    <button type="button">Save project</button>
+    <button type="button">Cancel</button>
+  </div>
+  </section>
+
+  <section id="services">
+  <h2>My services</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>Service</th>
+        <th>Category</th>
+        <th>Description</th>
+        <th>Price</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>House wiring</td>
+        <td>Electrical</td>
+        <td>Full wiring for rooms and homes</td>
+        <td>Fixed &middot; GH₵ 300</td>
+        <td><button type="button">Edit</button> <button type="button">Delete</button></td>
+      </tr>
+    </tbody>
+  </table>
+  <button type="button">+ Add service</button>
+  </section>
+
+  <button type="submit" class="btn btn-dark">Save profile</button> 
+  <a href="artisan-dashboard.html" class="btn btn-light">Cancel</a>
+  </main>
+  </div>
+   <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 artisanConnect</p>
+      <nav>
+        <a href="info.html">About</a>
+        <a href="info.html#contact">Contact</a>
+        <a href="info.html#faq">Help &amp; FAQs</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
